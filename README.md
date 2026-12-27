@@ -39,10 +39,10 @@ cp .env.example .env        # then put your key in ANTHROPIC_API_KEY
 docker compose up --build
 ```
 
-Open http://localhost:8000, upload a PDF, ask a question.
-API docs: http://localhost:8000/docs
+Open http://localhost:8081, upload a PDF, ask a question.
+API docs: http://localhost:8081/docs
 
-If port 8000 or 5433 is already taken on your machine, set `API_PORT` or
+If port 8081 or 5433 is already taken on your machine, set `API_PORT` or
 `DB_PORT` in `.env`.
 
 ## API
@@ -58,10 +58,10 @@ If port 8000 or 5433 is already taken on your machine, set `API_PORT` or
 Example:
 
 ```bash
-curl -F "file=@handbook.pdf" http://localhost:8000/documents
+curl -F "file=@handbook.pdf" http://localhost:8081/documents
 curl -H "Content-Type: application/json" \
      -d '{"question": "How many days of annual leave do I get?"}' \
-     http://localhost:8000/ask
+     http://localhost:8081/ask
 ```
 
 ```json

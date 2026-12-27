@@ -30,7 +30,7 @@ keeps the user's conversation context in one place.
 
 ## Setup (Windows, Claude Desktop)
 
-1. Start the API: `docker compose up -d` and check `http://localhost:8000/health`.
+1. Start the API: `docker compose up -d` and check `http://localhost:8081/health`.
 2. Create a small virtual environment for the MCP server (Python 3.10+):
 
    ```powershell
@@ -52,7 +52,7 @@ macOS/Linux: same steps with `.venv-mcp/bin/python` and forward slashes.
 
 | Variable | Default | Meaning |
 |---|---|---|
-| `RAG_API_URL` | `http://localhost:8000` | where the FastAPI app runs (match `API_PORT`) |
+| `RAG_API_URL` | `http://localhost:8081` | where the FastAPI app runs (match `API_PORT`) |
 | `RAG_API_TIMEOUT` | `120` | seconds per API call |
 
 ## Test and debug
