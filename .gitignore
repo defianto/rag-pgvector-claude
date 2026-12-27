@@ -4,3 +4,8 @@ __pycache__/
 .venv/
 .pytest_cache/
 .venv-mcp/
+
+# Private notes and API keys, never commit
+docs/
+Anthropic_API_KEY_20261227.txt
+Screenshot 2026-12-27 102132.png

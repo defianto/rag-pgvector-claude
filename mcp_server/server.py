@@ -8,7 +8,7 @@ Run it with `python mcp_server/server.py`. It talks MCP over stdin/stdout, so
 it must never print to stdout; anything for humans goes to stderr.
 
 Settings (environment variables):
-    RAG_API_URL      base URL of the FastAPI app (default http://localhost:8000)
+    RAG_API_URL      base URL of the FastAPI app (default http://localhost:8081)
     RAG_API_TIMEOUT  seconds to wait for one API call (default 120)
 """
 
@@ -24,7 +24,7 @@ from mcp.server.mcpserver.exceptions import ToolError
 from mcp.types import ToolAnnotations
 from pydantic import BaseModel
 
-API_URL = os.getenv("RAG_API_URL", "http://localhost:8000").rstrip("/")
+API_URL = os.getenv("RAG_API_URL", "http://localhost:8081").rstrip("/")
 API_TIMEOUT = float(os.getenv("RAG_API_TIMEOUT", "120"))
 MAX_UPLOAD_BYTES = 20 * 1024 * 1024  # same limit as the API
 

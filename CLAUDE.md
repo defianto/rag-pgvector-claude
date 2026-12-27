@@ -32,7 +32,7 @@ All commands run from the repo root. The app runs in Docker; the host Python
 version may not have wheels for every dependency, so prefer the container.
 
 ```bash
-docker compose up -d --build          # start db + api (UI at http://localhost:${API_PORT:-8000})
+docker compose up -d --build          # start db + api (UI at http://localhost:${API_PORT:-8081})
 docker compose logs -f api            # API logs
 docker compose run --rm -v "$PWD/tests:/code/tests" api \
   sh -c "pip install -q pytest && python -m pytest -q tests"   # unit tests
@@ -41,7 +41,7 @@ docker compose down                   # stop (keeps data)
 docker compose down -v                # stop AND delete the database volume
 ```
 
-Health check: `curl http://localhost:${API_PORT:-8000}/health` returns `{"status":"ok"}`.
+Health check: `curl http://localhost:${API_PORT:-8081}/health` returns `{"status":"ok"}`.
 
 ## Rules
 
